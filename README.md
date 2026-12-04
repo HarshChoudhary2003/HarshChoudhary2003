@@ -19,7 +19,7 @@
 ## 🎯 About Me
 
 <table>
-<tr>
+<tr> 
 <td width="60%" valign="top">
 
 - 🔭 I specialize in building **end-to-end AI-powered systems** — from model training to production deployment
