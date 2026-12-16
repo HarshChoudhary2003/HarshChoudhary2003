@@ -26,6 +26,10 @@
 </p>
 
 <p align="center">
+  <img src="profile/streak.svg" width="100%" alt="HarshChoudhary2003's daily contribution streak, longest streak, total contributions, and 90-day daily streak and contribution graph. Updated daily.">
+</p>
+
+<p align="center">
   <img src="profile/city-3d.svg" width="100%" alt="HarshChoudhary2003's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
 </p>
 
