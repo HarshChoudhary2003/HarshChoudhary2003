@@ -1,0 +1,63 @@
+{
+  "username": "HarshChoudhary2003",
+  "name": "Harsh Choudhary",
+  "accent": "#00d4ff",
+  "roles": ["AI Engineer", "Data Scientist", "Full-Stack ML"],
+  "chips": ["@HarshChoudhary2003", "open to opportunities"],
+  "headlines": [
+    "Building end-to-end AI, ML, and data systems.",
+    "Deep Learning, Computer Vision, NLP & MLOps.",
+    "Creator of datacraft-suite & 1000-AI-projects."
+  ],
+  "about": "Data Scientist and AI Engineer from India focused on end-to-end machine learning, deep learning, computer vision, NLP, and full-stack ML products. I turn raw data and research notebooks into scalable APIs, interactive analytics, and client-side data apps.",
+  "now": "expanding 1000-AI-projects, datacraft-suite, and LLM/RAG systems.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/harsh-choudhary",
+      "url": "https://www.linkedin.com/in/harsh-choudhary/"
+    }
+  ],
+  "work_subtitle": "AI, ML & data engineering",
+  "projects": [
+    {
+      "repo": "1000-AI-projects",
+      "description": "Library of 1,000 AI and ML projects across 25 domains with notebooks and blueprints.",
+      "language": "Jupyter Notebook",
+      "language_color": "#DA5B0B"
+    },
+    {
+      "repo": "datacraft-suite",
+      "description": "Local-first browser suite for data analytics, cleansing, and client-side AutoML.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "Real-world-AI-agents-hub",
+      "description": "Open-source collection of autonomous AI agents for research, coding, and automation.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "campaign-intelligence-ml",
+      "description": "End-to-end ML system for conversion prediction, campaign optimization, and monitoring.",
+      "language": "Jupyter Notebook",
+      "language_color": "#DA5B0B"
+    }
+  ],
+  "tools": [
+    "py",
+    "pytorch",
+    "tensorflow",
+    "sklearn",
+    "opencv",
+    "ts",
+    "react",
+    "fastapi",
+    "postgres",
+    "mongodb",
+    "docker",
+    "githubactions"
+  ]
+}
