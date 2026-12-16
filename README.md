@@ -32,10 +32,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/whoami.svg" width="100%" alt="HarshChoudhary Python class: AI Engineer, Data Scientist, Full-Stack ML.">
-</p>
-
-<p align="center">
   <img src="profile/streak.svg" width="100%" alt="HarshChoudhary2003's daily contribution streak, longest streak, total contributions, and 90-day daily streak and contribution graph. Updated daily.">
 </p>
 
@@ -44,19 +40,7 @@
 </p>
 
 <p align="center">
-  <img src="profile/rhythm.svg" width="100%" alt="HarshChoudhary2003's weekly coding rhythm and consistency metrics. Updated daily.">
-</p>
-
-<p align="center">
-  <img src="profile/velocity.svg" width="100%" alt="HarshChoudhary2003's 12-month monthly contributions and cumulative growth curve. Updated daily.">
-</p>
-
-<p align="center">
   <img src="profile/domains.svg" width="100%" alt="HarshChoudhary2003's repository breakdown across AI Agents, ML/DL, Data Analytics, and Full-Stack Web. Updated daily.">
-</p>
-
-<p align="center">
-  <img src="profile/recent-ships.svg" width="100%" alt="HarshChoudhary2003's most recently pushed public repositories. Updated daily.">
 </p>
 
 <p align="center">
