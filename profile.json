@@ -17,6 +17,18 @@
       "label": "LinkedIn",
       "handle": "in/harsh-choudhary",
       "url": "https://www.linkedin.com/in/harsh-choudhary/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@HarshChoudhary2003",
+      "url": "https://github.com/HarshChoudhary2003"
+    },
+    {
+      "kind": "email",
+      "label": "Email",
+      "handle": "harshchoudhary2003",
+      "url": "mailto:harshchoudhary2003@gmail.com"
     }
   ],
   "work_subtitle": "AI, ML & data engineering",

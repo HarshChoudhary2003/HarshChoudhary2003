@@ -30,10 +30,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Domain, rhythm, velocity, recent ships, and constellation visuals
+        run: python3 scripts/visuals.py ${{ github.repository_owner }} profile --accent "#00d4ff"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
-          git commit -m "Update profile city and fish" || exit 0
+          git commit -m "Update profile visuals" || exit 0
           git push

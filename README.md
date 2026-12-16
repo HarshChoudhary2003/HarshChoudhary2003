@@ -7,7 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/harsh-choudhary/"><img src="assets/link-1.svg" width="48%" alt="LinkedIn in/harsh-choudhary"></a>
+  <a href="https://www.linkedin.com/in/harsh-choudhary/"><img src="assets/link-1.svg" width="32%" alt="LinkedIn in/harsh-choudhary"></a>
+  <a href="https://github.com/HarshChoudhary2003"><img src="assets/link-2.svg" width="32%" alt="GitHub @HarshChoudhary2003"></a>
+  <a href="mailto:harshchoudhary2003@gmail.com"><img src="assets/link-3.svg" width="32%" alt="Email harshchoudhary2003"></a>
+</p>
+
+<p align="center">
+  <img src="assets/neural-pipeline.svg" width="100%" alt="End-to-end AI and ML neural pipeline: Data &amp; EDA, Model &amp; DL, Agents &amp; MLOps, Product UI.">
 </p>
 
 <p align="center">
@@ -26,11 +32,35 @@
 </p>
 
 <p align="center">
+  <img src="assets/whoami.svg" width="100%" alt="HarshChoudhary Python class: AI Engineer, Data Scientist, Full-Stack ML.">
+</p>
+
+<p align="center">
   <img src="profile/streak.svg" width="100%" alt="HarshChoudhary2003's daily contribution streak, longest streak, total contributions, and 90-day daily streak and contribution graph. Updated daily.">
 </p>
 
 <p align="center">
   <img src="profile/city-3d.svg" width="100%" alt="HarshChoudhary2003's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/rhythm.svg" width="100%" alt="HarshChoudhary2003's weekly coding rhythm and consistency metrics. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/velocity.svg" width="100%" alt="HarshChoudhary2003's 12-month monthly contributions and cumulative growth curve. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/domains.svg" width="100%" alt="HarshChoudhary2003's repository breakdown across AI Agents, ML/DL, Data Analytics, and Full-Stack Web. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/recent-ships.svg" width="100%" alt="HarshChoudhary2003's most recently pushed public repositories. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/constellation.svg" width="100%" alt="HarshChoudhary2003's top repositories neural constellation network. Updated daily.">
 </p>
 
 <p align="center">
