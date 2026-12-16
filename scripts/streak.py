@@ -110,7 +110,7 @@ def render(d):
 
     # Card 1: Total Contributions
     x1 = xs[0]
-    span_txt = f"{fmt_short(st['first'])} – {fmt_date(st['last'])}" if st["first"] else ""
+    span_txt = f"{fmt_date(st['first'])} – {fmt_date(st['last'])}" if st["first"] else ""
     c1 = (
         f'<rect x="{x1}" y="{cy0}" width="{cw}" height="{ch}" rx="16" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".12"/>'
         f'<text x="{x1 + cw / 2}" y="{cy0 + 28}" {MONO} font-size="12" fill="#9aa0c4" text-anchor="middle">TOTAL CONTRIBUTIONS (12M)</text>'

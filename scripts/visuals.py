@@ -59,6 +59,11 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
+def trunc(s, n):
+    s = str(s or "")
+    return s if len(s) <= n else s[: max(1, n - 3)] + "..."
+
+
 def fetch_rich(login, token):
     repos, after, user = [], None, None
     while True:
@@ -153,8 +158,8 @@ def render_domains(d):
         pct = cnt / total * 100
         bw = max(8.0, (cnt / max_cnt) * bar_max_w) if cnt > 0 else 4.0
         col = info["color"]
-        examples = ", ".join(r["name"] for r in sorted(info["repos"], key=lambda x: x.get("stargazerCount", 0), reverse=True)[:2]) or "—"
-        examples = textwrap.shorten(examples, 44, placeholder="...")
+        examples = ", ".join(trunc(r["name"], 24) for r in sorted(info["repos"], key=lambda x: x.get("stargazerCount", 0), reverse=True)[:2]) or "—"
+        examples = trunc(examples, 44)
 
         row = (
             f'<rect x="34" y="{y}" width="{W - 68}" height="{rh}" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".09"/>'
@@ -321,7 +326,7 @@ def render_recent_ships(d):
         x = 34 + (idx % 2) * (cw + gap)
         y = 68 + (idx // 2) * (ch + gap)
         col = [ACCENT, CYAN, VIOLET, ORANGE][idx % 4]
-        name = textwrap.shorten(r["name"], 30, placeholder="...")
+        name = trunc(r["name"], 30)
         desc = textwrap.shorten(r.get("description") or "Active repository on GitHub.", 66, placeholder="...")
         lang = (r.get("primaryLanguage") or {}).get("name") or "Code"
         lcol = (r.get("primaryLanguage") or {}).get("color") or "#8b949e"
@@ -383,10 +388,12 @@ def render_constellation(d):
         parts.append(f'<circle r="2.4" fill="{CYAN}"><animateMotion path="{pd}" dur="{2.8 + (idx % 4) * 0.4:.1f}s" begin="{idx * 0.25:.2f}s" repeatCount="indefinite"/></circle>')
 
     # Center hub
+    hub_lbl = trunc(f"@{d['login']}", 20)
+    hub_fs = 9.5 if len(hub_lbl) > 15 else 11
     parts.append(
-        f'<circle cx="{cx0}" cy="{cy0}" r="34" fill="#0b1030" stroke="{ACCENT}" stroke-width="2.5"/>'
-        f'<text x="{cx0}" y="{cy0 - 2}" {MONO} font-size="11" font-weight="700" fill="{ACCENT}" text-anchor="middle">@{esc(d["login"][:12])}</text>'
-        f'<text x="{cx0}" y="{cy0 + 14}" {MONO} font-size="10" fill="#9aa0c4" text-anchor="middle">{len(pool)} repos</text>'
+        f'<circle cx="{cx0}" cy="{cy0}" r="46" fill="#0b1030" stroke="{ACCENT}" stroke-width="2.5"/>'
+        f'<text x="{cx0}" y="{cy0 - 2}" {MONO} font-size="{hub_fs}" font-weight="700" fill="{ACCENT}" text-anchor="middle">{esc(hub_lbl)}</text>'
+        f'<text x="{cx0}" y="{cy0 + 15}" {MONO} font-size="10" fill="#9aa0c4" text-anchor="middle">{len(pool)} repos</text>'
     )
 
     # Repo nodes
@@ -398,7 +405,7 @@ def render_constellation(d):
         lcol = (r.get("primaryLanguage") or {}).get("color") or ACCENT
         seen_langs[lang] = lcol
         rad = min(14, 7 + stars * 1.6)
-        short = textwrap.shorten(r["name"], 22, placeholder="...")
+        short = trunc(r["name"], 22)
         dy_lbl = -rad - 8 if ny <= cy0 else rad + 16
         parts.append(
             f'<circle cx="{nx:.1f}" cy="{ny:.1f}" r="{rad + 5:.1f}" fill="{lcol}" fill-opacity=".16"/>'
