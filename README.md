@@ -29,7 +29,7 @@
 
 <p align="center">
   <img src="assets/tools.svg" width="100%" alt="Tools I use: py, pytorch, tensorflow, sklearn, opencv, ts, react, fastapi, postgres, mongodb, docker, githubactions">
-</p>
+</p> 
 
 <p align="center">
   <img src="profile/streak.svg" width="100%" alt="HarshChoudhary2003's daily contribution streak, longest streak, total contributions, and 90-day daily streak and contribution graph. Updated daily.">
