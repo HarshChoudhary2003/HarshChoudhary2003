@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/harsh-choudhary/"><img src="assets/link-1.svg" width="32%" alt="LinkedIn in/harsh-choudhary"></a>
+  <a href="https://www.linkedin.com/in/harshchoudhary2003/"><img src="assets/link-1.svg" width="32%" alt="LinkedIn in/harsh-choudhary"></a>
   <a href="https://github.com/HarshChoudhary2003"><img src="assets/link-2.svg" width="32%" alt="GitHub @HarshChoudhary2003"></a>
   <a href="mailto:harshchoudhary2003@gmail.com"><img src="assets/link-3.svg" width="32%" alt="Email harshchoudhary2003"></a>
 </p>
