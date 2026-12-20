@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/hero.svg" width="100%" alt="Harsh Choudhary. AI Engineer / Data Scientist / Full-Stack ML.">
 </p>
-   
+    
 <p align="center">
   <img src="assets/about.svg" width="100%" alt="Building end-to-end AI, ML, and data systems. Deep Learning, Computer Vision, NLP &amp; MLOps. Creator of datacraft-suite &amp; 1000-AI-projects. Data Scientist and AI Engineer from India focused on end-to-end machine learning, deep learning, computer vision, NLP, and full-stack ML products. I turn raw data and research notebooks into scalable APIs, interactive analytics, and client-side data apps. Right now: expanding 1000-AI-projects, datacraft-suite, and LLM/RAG systems.">
 </p>
